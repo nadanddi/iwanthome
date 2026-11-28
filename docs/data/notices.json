@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:14+09:00",
+ "updated": "2026-11-29T00:25+09:00",
  "notices": [
   {
    "id": "main-220397",
@@ -73,7 +73,7 @@
    "belts": [
     "YELLOW"
    ],
-   "deadline": "2026-12-11",
+   "deadline": "2026-12-12",
    "required": true,
    "easy": null
   },
