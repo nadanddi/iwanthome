@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-30T08:58+09:00",
+ "updated": "2026-11-30T16:55+09:00",
  "notices": [
+  {
+   "id": "main-220427",
+   "source": "교내공지",
+   "title": "[연금관리학과] 2026학년도 국민연금공단 현직자 특강(2차) 사전신청 안내 (큰사람포인트 10점, 간식증정)",
+   "posted": "2026-11-30",
+   "url": "https://www.jbnu.ac.kr/web/Board/220427/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 1. 초청 명사 : 국민연금공단 연구위원 현직자 \n 2. 일시/장소 : 2026. 12. 2.(수) 10:00-11:00 경상대학 2호관 402호 \n 3. 참여대상 : 전북대학교 전체 재학생 \n 4. 신청방법 : 구글폼 신청 https://forms.gle/DdxDwLTesgMDy3797 \n 5. 참여혜택 : 큰사람포인트 10점, 간식제공\n 신청 후 취소문의는 연금관리학과 사무실 (063-219-5504)",
+   "points": 10,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-11-30T16:55+09:00"
+  },
   {
    "id": "main-220411",
    "source": "교내공지",
@@ -87,7 +101,7 @@
    "belts": [
     "YELLOW"
    ],
-   "deadline": "2026-12-13",
+   "deadline": "2026-12-10",
    "required": true,
    "easy": null
   },
@@ -254,6 +268,20 @@
    "required": false,
    "easy": "온라인 참여",
    "firstSeen": "2026-11-24T22:31+09:00"
+  },
+  {
+   "id": "main-220214",
+   "source": "교내공지",
+   "title": "2026학년도 2학기 학사지도교수 상담 일정 안내",
+   "posted": "2026-11-24",
+   "url": "https://www.jbnu.ac.kr/web/Board/220214/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 26학년도 2학기 학사지도교수 상담일정 안내 \n ※ 화학공학부 신청 링크 : https://docs.google.com/forms/d/e/1FAIpQLSeNHtIigIeqLicvG95z4UqjHVxwHULuSuGGYjKnP13f-okKww/viewform",
+   "points": null,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-11-30T16:55+09:00"
   },
   {
    "id": "main-220198",
