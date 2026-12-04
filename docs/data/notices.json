@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:36+09:00",
+ "updated": "2026-12-05T05:41+09:00",
  "notices": [
   {
    "id": "main-220699",
@@ -69,10 +69,9 @@
    "summary": "",
    "points": null,
    "belts": [],
-   "deadline": "2026-12-18",
+   "deadline": "2026-12-19",
    "required": false,
-   "easy": null,
-   "firstSeen": "2026-12-04T18:36+09:00"
+   "easy": null
   },
   {
    "id": "main-220665",
@@ -340,7 +339,7 @@
    "belts": [
     "YELLOW"
    ],
-   "deadline": "2026-12-10",
+   "deadline": "2026-12-11",
    "required": true,
    "easy": null
   },
