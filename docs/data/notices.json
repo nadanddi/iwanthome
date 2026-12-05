@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:53+09:00",
+ "updated": "2026-12-06T05:19+09:00",
  "notices": [
   {
    "id": "main-220699",
@@ -69,7 +69,7 @@
    "summary": "",
    "points": null,
    "belts": [],
-   "deadline": "2026-12-18",
+   "deadline": "2026-12-19",
    "required": false,
    "easy": null
   },
@@ -339,7 +339,7 @@
    "belts": [
     "YELLOW"
    ],
-   "deadline": "2026-12-10",
+   "deadline": "2026-12-11",
    "required": true,
    "easy": null
   },
@@ -2066,23 +2066,6 @@
    "belts": [],
    "deadline": null,
    "required": false,
-   "easy": null,
-   "firstSeen": "2026-11-11T15:49+09:00"
-  },
-  {
-   "id": "main-215952",
-   "source": "교내공지",
-   "title": "[레드/블루벨트 필수선택] 2026학년도 하계 NCS 직업기초능력평가 집중교육 참여자 모집",
-   "posted": "2026-08-07",
-   "url": "https://www.jbnu.ac.kr/web/Board/215952/detailView.do?pageIndex=1&menu=2377",
-   "summary": ">\n .",
-   "points": null,
-   "belts": [
-    "BLUE",
-    "RED"
-   ],
-   "deadline": null,
-   "required": true,
    "easy": null,
    "firstSeen": "2026-11-11T15:49+09:00"
   }
