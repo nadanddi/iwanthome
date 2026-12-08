@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T13:14+09:00",
+ "updated": "2026-12-09T03:06+09:00",
  "notices": [
+  {
+   "id": "main-220798",
+   "source": "교내공지",
+   "title": "제27기 학생홍보대사 서류 합격자 안내",
+   "posted": "2026-12-07",
+   "url": "https://www.jbnu.ac.kr/web/Board/220798/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 제27기 학생홍보대사 면접 대상자를 붙임과 같이 공지합니다.\n ◆ 면접 일정\n - 면접 일시 : 2026.12.10.(목) ~ 2026.12.11.(금)\n - 면접 장소 : JBNU인터내셔널센터 4층 423호\n ◆ 유의사항\n - 배정된 면접 일시를 꼭 확인하시고, 배정된 시간 10분 전에 도착하시기 바랍니다.\n - 신분증 또는 학생증(모바일 학생증 가능)을 지참하여 참석하여 주시기 바랍니다.\n - 면접 시간과 수업 시간이 겹칠 경우, 면접 시간 변경 가능합니다.\n ※ 문의 : 홍보실 270-2128/4838",
+   "points": null,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-09T03:06+09:00"
+  },
   {
    "id": "main-220699",
    "source": "교내공지",
@@ -69,7 +83,7 @@
    "summary": "",
    "points": null,
    "belts": [],
-   "deadline": "2026-12-18",
+   "deadline": "2026-12-19",
    "required": false,
    "easy": null
   },
@@ -339,7 +353,7 @@
    "belts": [
     "YELLOW"
    ],
-   "deadline": "2026-12-10",
+   "deadline": "2026-12-11",
    "required": true,
    "easy": null
   },
