@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-14T06:28+09:00",
+ "updated": "2026-12-14T22:51+09:00",
  "notices": [
+  {
+   "id": "main-221040",
+   "source": "교내공지",
+   "title": "[RED/ORANGE BELT] 큰사람프로젝트 'AI 면접' 항목 이수 방법 안내(12월16일 마감)",
+   "posted": "2026-12-14",
+   "url": "https://www.jbnu.ac.kr/web/Board/221040/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 12월 16일(수)까지 AI면접 항목을 이수한 경우, 2026학년도 2학기 큰사람프로젝트 포인트 마감일 이전에 포인트 부여 예정 \n ※12월 16일 이후 이수한 경우, 익월(27년 1월)에 포인트 부여 예정 \n ※ 이용횟수와 관계없이 월 최대 10점(1회)만 인정됩니다 .",
+   "points": null,
+   "belts": [
+    "ORANGE",
+    "RED"
+   ],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-14T22:51+09:00"
+  },
+  {
+   "id": "main-221029",
+   "source": "교내공지",
+   "title": "<2026학년도 2학기 큰사람프로젝트 포인트 마감 안내(~12.18.(금) 15:00까지)>",
+   "posted": "2026-12-14",
+   "url": "https://www.jbnu.ac.kr/web/Board/221029/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n - 2 학기 포인트 신청마감 : 12.18.( 금 ) 15:00 \n - 2 학기 장학생 선발일시 : 12.22.( 화 ) 10:00 \n - 장학금 입금예정 : 2027.2 월 중순이내 ( ※ 반드시 입금 시까지 재학생 신분 유지 ) \n * 2026 년 폭력예방교육 이수 (LMS 학습관리시스템 ) 1 회 필수 \n * 직전학기 (2026.1 학기 ) 성적 (2.75 이상 ) 등 선발기준 꼭 확인하시기 바랍니다 .",
+   "points": null,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-14T22:51+09:00"
+  },
   {
    "id": "main-220903",
    "source": "교내공지",
@@ -113,7 +144,7 @@
    "summary": "",
    "points": null,
    "belts": [],
-   "deadline": "2026-12-21",
+   "deadline": "2026-12-18",
    "required": false,
    "easy": null
   },
