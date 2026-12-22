@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-21T06:27+09:00",
+ "updated": "2026-12-22T15:32+09:00",
  "notices": [
+  {
+   "id": "main-221334",
+   "source": "교내공지",
+   "title": "[연금관리학과] 2026년도 공기업 취업 대비 NCS 특강 참여자 선발 안내 (큰사람포인트 10점, 간식제공)",
+   "posted": "2026-12-22",
+   "url": "https://www.jbnu.ac.kr/web/Board/221334/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 1. 프로그램 개요\n 프로그램명: 2026 공기업 취업 대비 NCS 실전 특강 \n 교육내용: NCS 직업기초능력평가(의사소통, 수리, 문제해결 등) 유형별 공략 및 실전 문제 풀이\n 교육기간: 2026년 12월 29일 (화) 10:00-12:00 \n 교육장소: 전북대학교 경상대학 2호관 212호 \n 모집대상: 전북대학교 재학생 30명\n 참여혜택: 특강 교안제공, 큰사람포인트 10점(전과정 참여시), 간식제공 \n 2. 신청 및 선발 안내 \n 신청기간: 2026년 12월 28일(월) 17:00까지\n 신청방법: 구글 폼 접수(선착순 마감) https://forms.gle/DC2V19XRXwFnJcNm9 \n 접수 이메일: pension24@jbnu.ac.kr\n 선발기준: 접수 기한 내 신청자 중 우선순위에 따",
+   "points": 10,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-22T15:32+09:00"
+  },
+  {
+   "id": "main-221310",
+   "source": "교내공지",
+   "title": "[언어교육부] 12월 외국어 강좌 특강 안내(재학생 큰사람 포인트 10점 부여)",
+   "posted": "2026-12-22",
+   "url": "https://www.jbnu.ac.kr/web/Board/221310/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 언어교육부에서 재학생 및 일반인분들을 위한 유익한 외국어 강좌 특강을\n JBNU 인터내셔널센터에서 다음과 같이 실시하오니 많은 참여 바랍니다 . \n ○ 참가혜택 : 재학생 큰사람 포인트 10 점 부여 (1 월 중 지급 ) \n ○ 문의 : https://pf.kakao.com/_xbYIxkK/chat ( 카카오톡 플러스친구 ) \n ○ 신청방법 아래 참조 \n <신청 바로가기> \n https://jump.jbnu.ac.kr/felelgn",
+   "points": 10,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-22T15:32+09:00"
+  },
+  {
+   "id": "main-221268",
+   "source": "교내공지",
+   "title": "제27기 학생홍보대사 면접 합격자 안내",
+   "posted": "2026-12-21",
+   "url": "https://www.jbnu.ac.kr/web/Board/221268/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">\n 제27기 학생홍보대사 면접 합격자를 붙임과 같이 공지합니다. \n 추후 교육 일정은 개별 안내할 예정입니다.\n 문의: 전북대학교 홍보실 063-270-2128, 4838",
+   "points": null,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-22T15:32+09:00"
+  },
+  {
+   "id": "main-221244",
+   "source": "교내공지",
+   "title": "[취업진로지원과] AI JOB@JBNU 참여 이벤트 안내(배민 쿠폰 지급)",
+   "posted": "2026-12-21",
+   "url": "https://www.jbnu.ac.kr/web/Board/221244/detailView.do?pageIndex=1&menu=2377",
+   "summary": ">",
+   "points": null,
+   "belts": [],
+   "deadline": null,
+   "required": false,
+   "easy": null,
+   "firstSeen": "2026-12-22T15:32+09:00"
+  },
   {
    "id": "main-221161",
    "source": "교내공지",
@@ -200,7 +256,7 @@
    "summary": "",
    "points": null,
    "belts": [],
-   "deadline": "2026-12-21",
+   "deadline": null,
    "required": false,
    "easy": null
   },
