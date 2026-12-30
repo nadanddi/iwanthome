@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:01+09:00",
+ "updated": "2026-12-31T08:41+09:00",
  "notices": [
   {
    "id": "main-221621",
@@ -2365,20 +2365,6 @@
    ],
    "deadline": null,
    "required": true,
-   "easy": null,
-   "firstSeen": "2026-11-11T15:49+09:00"
-  },
-  {
-   "id": "main-216881",
-   "source": "교내공지",
-   "title": "<2026학년도 2학기 큰사람프로젝트 글로컬 벨트 장학생 선발 안내>",
-   "posted": "2026-09-01",
-   "url": "https://www.jbnu.ac.kr/web/Board/216881/detailView.do?pageIndex=1&menu=2377",
-   "summary": ">\n - 2 학기 포인트 신청마감 : 12.18.( 금 ) 15:00 \n - 2 학기 장학생 선발일시 : 12.22.( 화 ) 10:00 \n * 2026 년 폭력예방교육 이수 (LMS 학습관리시스템 ) 1회 필수 \n * 직전학기 (2026.1 학기 ) 성적 (2.75 이상 ) 등 선발기준 꼭 확인하시기 바랍니다 .",
-   "points": null,
-   "belts": [],
-   "deadline": null,
-   "required": false,
    "easy": null,
    "firstSeen": "2026-11-11T15:49+09:00"
   }
